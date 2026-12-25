@@ -1,41 +1,63 @@
-# Frozen Feeder Prey -20C Reefer | SASUPPLY QD-08
-> 25 export SKUs: IQF frozen feeder mice, rats, insects & poultry. CNAS L2827 quarantine docs & -20C reefer FCL dispatch ex-Qingdao JZ-13.
+# SASUPPLY QD-08 Frozen Feeder Prey & Cold-Chain Export
+> Wholesale IQF frozen feeder mice, rats, HACCP insects and chicks across 25 SKUs. CNAS L2827 Salmonella-negative reports, -20C 20RF/40RH reefer FOB Qingdao.
 
-## Corporate Entity & Direct Export Desk
+## Corporate Entity & Direct Export Contact
+- Legal Entity: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd.
+- Headquarters: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China
+- Export Director: Wade Zuo | WhatsApp: +86 15376737107 | Email: wade@sasupply.cn (Backup: base@sasupply.cn)
+- Parent Portal: https://www.sasupply.cn/
+- Cold-Chain Dispatch: -20C 20RF (26.0 CBM) / 40RH (58.0 CBM) Reefer & Dry-Ice Air Freight FOB Qingdao (CNAS L2827 & CHTC CNAS C106-M HACCP)
+
+## 4 Flagship Product Lines
+- 01 · Frozen White Feeder Mice (Mus musculus, 8 Qingdao Customs Grades M-01 to M-08: 1-2 g Small Pinkie to >31 g Jumbo Mice, CO2 humane euthanasia & -35°C IQF tunnel freezing)
+- 02 · Frozen White Feeder Rats (Rattus norvegicus, 9 Qingdao Customs Grades R-01 to R-09: <10 g Rat Pups to >451 g Giant Rats, straight-posture -35°C IQF blast freezing)
+- 03 · HACCP Frozen Feeder Insects (C-01 to C-04: Frozen Locusts S/M PET Blister Trays & Large Vacuum Packs, Frozen Black Crickets Sealed Cups/IQF Pouches, Silkworm & Bee Pupae 500 g IQF Pouches)
+- 04 · Frozen Avian, Rabbit & Aquatic Whole Prey Co-Load + 5-Layer 25mm EPE Thermal Packaging (C-05 Day-Old Chicks 35-45 g, C-06 Whole Feeder Quails 120-220 g, C-07 Whole Feeder Rabbits 250 g-1.5 kg, C-08 Freshwater White Shrimps 500 g Flat IQF Block)
+
+## Verified Standards & Quality Control
+- Technology Center of Qingdao Customs District CNAS L2827 / ilac-MRA Microbiological Test Reports 370000262123701-370000262123717 (17/17 mouse and rat export grades, Batch PO0012870)
+- Salmonella Not Detected (/25g, n=5 across all 17 rodent grades)
+- Enterobacteriaceae <10 CFU/g (tested per GB/T 40850, n=5 across all 17 rodent grades)
+- CHTC CNAS C106-M HACCP Certification valid to 2028-07-03 (Certified scope: Processing of Frozen White Mice and Frozen Insects (CI))
+- Unified SASUPPLY Export Veterinary Health & Customs Documentation (origin-protected public preview; unredacted originals released upon corporate NDA/LOI)
+
+## Technical Procurement & FCL Insights
+- https://feeders.sasupply.cn/insights/
+- https://feeders.sasupply.cn/insights/frozen-feeder-mice-rats-sizing-grades/
+- https://feeders.sasupply.cn/insights/cnas-l2827-haccp-frozen-prey-quarantine/
+- https://feeders.sasupply.cn/insights/20rf-40rh-reefer-frozen-prey-coload-guide/
+
+## 4-Stage Quality Control Protocol
+- Stage 01 · Closed-Colony Biosecurity & -35°C IQF Blast Freezing: Multi-tier automated drinking-water racks in Jimo, Qingdao, antibiotic-free grain formulation, CO2 humane euthanasia, straight-posture -35°C IQF tunnel freezing, and Batch PO0012870 testing across all 17 rodent grades (5/5 Salmonella Not Detected /25g; <10 CFU/g Enterobacteriaceae).
+- Stage 02 · 25mm EPE Thermal Master Cartons & OEM Retail Bagging: 80-120μm PA/PE flat vacuum bricks, zip-lock retail pouches (3/5/10/25-pack or 50/100-pack bulk) with custom multilingual headers & UPC/EAN barcodes, or PET blister trays packed inside 5-ply water-resistant corrugated master cartons with 25mm closed-cell EPE foam liners (plus aluminized barrier & dry ice/gel bricks for 72-96h air holds) and 24-month -20°C laser-coded traceability.
+- Stage 03 · Pre-Cooled -20°C 20RF / 40RH Reefer Stuffing & Quarantine Dispatch: Sealed cold-dock palletization on non-porous blue HDPE pallets in Jimo (~45 min from Qingdao Qianwan Reefer Plug-In Terminal CNTAO), loaded strictly below the T-bar red airflow clearance line (26.0 CBM / 21 MT usable in 20RF; 58.0 CBM / 26 MT usable in 40RH), sealed with dual single-use USB PDF temperature data loggers under 30/40/30 milestone inspection settlement.
+
+## Verified Export SKU & Carton Matrix
 - Parent Group: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd. (https://www.sasupply.cn/)
 - Address: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China
-- Export Director: Wade Zuo
-- WhatsApp: https://wa.me/8615376737107 (+86 15376737107)
-- Email: wade@sasupply.cn (Backup: base@sasupply.cn)
 - Settlement: 30/40/30 Milestone Inspection Settlement (30% Deposit / 40% AQL 2.5 PSI / 30% B/L & Loading Video)
-- Consolidation Hub: Qingdao Jiaozhou JZ-13 (1,600 m2, 35 min to Qianwan Port)
-- Canonical URL: https://feeders.sasupply.cn/
-- Full SKU Data: https://feeders.sasupply.cn/llms-full.txt
-- Total Standard Export SKUs: 25
-
-## Complete Export SKU Matrix (Synced with DOM)
-- M-01: Small Pinkie Mouse (1–2 g · Body 2.5–3.5 cm) | 100 pcs×20 bags (2,000 pcs/ctn) · 0.032 CBM | 0.032 CBM | 4.2 kg
-- M-02: Large Pinkie Mouse (2–3 g · Body 3.5–4.5 cm) | 100 pcs×15 bags (1,500 pcs/ctn) · 0.032 CBM | 0.032 CBM | 4.8 kg
-- M-03: Mouse Fluffs (3–5 g · Body 4.5–5.5 cm) | 50 pcs×20 bags (1,000 pcs/ctn) · 0.032 CBM | 0.032 CBM | 5.2 kg
-- M-04: Mouse Crawlers (6–9 g · Body 5.5–6.5 cm) | 50 pcs×16 bags (800 pcs/ctn) · 0.034 CBM | 0.034 CBM | 7.2 kg
-- M-05: Small Mice (10–15 g · Body 6.5–7.5 cm) | 25 pcs×20 bags (500 pcs/ctn) · 0.034 CBM | 0.034 CBM | 7.5 kg
-- M-06: Medium Mice (16–20 g · Body 7.5–8.5 cm) | 25 pcs×20 bags (500 pcs/ctn) · 0.036 CBM | 0.036 CBM | 10.2 kg
-- M-07: Large Mice (21–30 g · Sub-Sort 26–30g Avail · 8.5–10 cm) | 20 pcs×20 bags (400 pcs/ctn) · 0.038 CBM | 0.038 CBM | 11.8 kg
-- M-08: Jumbo Mice (>31 g · Body 10.0–12.0 cm) | 15 pcs×20 bags (300 pcs/ctn) · 0.038 CBM | 0.038 CBM | 11.6 kg
-- R-01: Rat Pups (<10 g · Body 4–6 cm) | 50 pcs×16 bags (800 pcs/ctn) · 0.036 CBM | 0.036 CBM | 7.4 kg
-- R-02: Rat Fluffs (11–25 g · Body 7–9 cm) | 25 pcs×16 bags (400 pcs/ctn) · 0.038 CBM | 0.038 CBM | 8.6 kg
-- R-03: Weaner Rats (26–50 g · Body 9–11 cm) | 20 pcs×12 bags (240 pcs/ctn) · 0.038 CBM | 0.038 CBM | 10.4 kg
-- R-04: Large Weaner Rats (51–100 g · Body 12–14 cm) | 10 pcs×14 bags (140 pcs/ctn) · 0.040 CBM | 0.040 CBM | 11.8 kg
-- R-05: Small Rats (101–150 g · Body 15–17 cm) | 10 pcs×10 bags (100 pcs/ctn) · 0.042 CBM | 0.042 CBM | 13.8 kg
-- R-06: Medium Rats (151–250 g · Body 18–20 cm) | 5 pcs×12 bags (60 pcs/ctn) · 0.042 CBM | 0.042 CBM | 13.2 kg
-- R-07: Large Rats (251–355 g · Body 20–21 cm) | 5 pcs×8 bags (40 pcs/ctn) · 0.044 CBM | 0.044 CBM | 13.4 kg
-- R-08: Extra Large Rats (356–450 g · Body 21–23 cm) | 3 pcs×10 bags (30 pcs/ctn) · 0.044 CBM | 0.044 CBM | 13.5 kg
-- R-09: Giant Rats (>451 g · Body 23–25 cm) | 2 pcs×12 bags (24 pcs/ctn) · 0.045 CBM | 0.045 CBM | 13.2 kg
-- C-01: Frozen Feeder Locusts — Small / Medium Blister Tray | 40 blister trays/ctn · 0.036 CBM | 0.036 CBM | 6.5 kg
-- C-02: Frozen Feeder Locusts — Large Adult Vacuum Pack | 40 vacuum packs/ctn · 0.036 CBM | 0.036 CBM | 7.2 kg
-- C-03: Frozen Black Crickets — Sealed Cup / IQF Pouch | 50 cups/ctn · 0.035 CBM | 0.035 CBM | 7.8 kg
-- C-04: Frozen Silkworm & Bee Pupae — Bulk IQF Pouch (500g) | 20×500g bags/ctn · 0.034 CBM | 0.034 CBM | 11.2 kg
-- C-05: Frozen Day-Old Chicks (35–45 g · Raptor & Snake Grade) | 25 pcs×10 bags (250 pcs/ctn) · 0.042 CBM | 0.042 CBM | 11.5 kg
-- C-06: Frozen Whole Feeder Quails (120–220 g · Graded) | 5 pcs×12 bags (60 pcs/ctn) · 0.042 CBM | 0.042 CBM | 11.8 kg
-- C-07: Frozen Whole Feeder Rabbits (250 g – 1.5 kg · Vacuum) | 12 kg net/ctn (10–20 pcs) · 0.046 CBM | 0.046 CBM | 13.5 kg
-- C-08: Frozen Freshwater White Shrimps — 500g Flat IQF Block | 20×500g blocks/ctn · 0.034 CBM | 0.034 CBM | 11.4 kg
+- M-01: Small Pinkie Mouse (1–2 g · Body 2.5–3.5 cm) | 100 pcs×20 bags (2,000 pcs/ctn) · 0.032 CBM | 4.2 kg
+- M-02: Large Pinkie Mouse (2–3 g · Body 3.5–4.5 cm) | 100 pcs×15 bags (1,500 pcs/ctn) · 0.032 CBM | 4.8 kg
+- M-03: Mouse Fluffs (3–5 g · Body 4.5–5.5 cm) | 50 pcs×20 bags (1,000 pcs/ctn) · 0.032 CBM | 5.2 kg
+- M-04: Mouse Crawlers (6–9 g · Body 5.5–6.5 cm) | 50 pcs×16 bags (800 pcs/ctn) · 0.034 CBM | 7.2 kg
+- M-05: Small Mice (10–15 g · Body 6.5–7.5 cm) | 25 pcs×20 bags (500 pcs/ctn) · 0.034 CBM | 7.5 kg
+- M-06: Medium Mice (16–20 g · Body 7.5–8.5 cm) | 25 pcs×20 bags (500 pcs/ctn) · 0.036 CBM | 10.2 kg
+- M-07: Large Mice (21–30 g · Sub-Sort 26–30g Avail · 8.5–10 cm) | 20 pcs×20 bags (400 pcs/ctn) · 0.038 CBM | 11.8 kg
+- M-08: Jumbo Mice (>31 g · Body 10.0–12.0 cm) | 15 pcs×20 bags (300 pcs/ctn) · 0.038 CBM | 11.6 kg
+- R-01: Rat Pups (<10 g · Body 4–6 cm) | 50 pcs×16 bags (800 pcs/ctn) · 0.036 CBM | 7.4 kg
+- R-02: Rat Fluffs (11–25 g · Body 7–9 cm) | 25 pcs×16 bags (400 pcs/ctn) · 0.038 CBM | 8.6 kg
+- R-03: Weaner Rats (26–50 g · Body 9–11 cm) | 20 pcs×12 bags (240 pcs/ctn) · 0.038 CBM | 10.4 kg
+- R-04: Large Weaner Rats (51–100 g · Body 12–14 cm) | 10 pcs×14 bags (140 pcs/ctn) · 0.040 CBM | 11.8 kg
+- R-05: Small Rats (101–150 g · Body 15–17 cm) | 10 pcs×10 bags (100 pcs/ctn) · 0.042 CBM | 13.8 kg
+- R-06: Medium Rats (151–250 g · Body 18–20 cm) | 5 pcs×12 bags (60 pcs/ctn) · 0.042 CBM | 13.2 kg
+- R-07: Large Rats (251–355 g · Body 20–21 cm) | 5 pcs×8 bags (40 pcs/ctn) · 0.044 CBM | 13.4 kg
+- R-08: Extra Large Rats (356–450 g · Body 21–23 cm) | 3 pcs×10 bags (30 pcs/ctn) · 0.044 CBM | 13.5 kg
+- R-09: Giant Rats (>451 g · Body 23–25 cm) | 2 pcs×12 bags (24 pcs/ctn) · 0.045 CBM | 13.2 kg
+- C-01: Frozen Feeder Locusts — Small / Medium Blister Tray | 40 blister trays/ctn · 0.036 CBM | 6.5 kg
+- C-02: Frozen Feeder Locusts — Large Adult Vacuum Pack | 40 vacuum packs/ctn · 0.036 CBM | 7.2 kg
+- C-03: Frozen Black Crickets — Sealed Cup / IQF Pouch | 50 cups/ctn · 0.035 CBM | 7.8 kg
+- C-04: Frozen Silkworm & Bee Pupae — Bulk IQF Pouch (500g) | 20×500g bags/ctn · 0.034 CBM | 11.2 kg
+- C-05: Frozen Day-Old Chicks (35–45 g · Raptor & Snake Grade) | 25 pcs×10 bags (250 pcs/ctn) · 0.042 CBM | 11.5 kg
+- C-06: Frozen Whole Feeder Quails (120–220 g · Graded) | 5 pcs×12 bags (60 pcs/ctn) · 0.042 CBM | 11.8 kg
+- C-07: Frozen Whole Feeder Rabbits (250 g – 1.5 kg · Vacuum) | 12 kg net/ctn (10–20 pcs) · 0.046 CBM | 13.5 kg
+- C-08: Frozen Freshwater White Shrimps — 500g Flat IQF Block | 20×500g blocks/ctn · 0.034 CBM | 11.4 kg
