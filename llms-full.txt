@@ -27,7 +27,7 @@
 - https://feeders.sasupply.cn/insights/cnas-l2827-haccp-frozen-prey-quarantine/
 - https://feeders.sasupply.cn/insights/20rf-40rh-reefer-frozen-prey-coload-guide/
 
-## 4-Stage Quality Control Protocol
+## 3-Stage Cold-Chain Quality Control Protocol
 - Stage 01 · Closed-Colony Biosecurity & -35°C IQF Blast Freezing: Multi-tier automated drinking-water racks in Jimo, Qingdao, antibiotic-free grain formulation, CO2 humane euthanasia, straight-posture -35°C IQF tunnel freezing, and Batch PO0012870 testing across all 17 rodent grades (5/5 Salmonella Not Detected /25g; <10 CFU/g Enterobacteriaceae).
 - Stage 02 · 25mm EPE Thermal Master Cartons & OEM Retail Bagging: 80-120μm PA/PE flat vacuum bricks, zip-lock retail pouches (3/5/10/25-pack or 50/100-pack bulk) with custom multilingual headers & UPC/EAN barcodes, or PET blister trays packed inside 5-ply water-resistant corrugated master cartons with 25mm closed-cell EPE foam liners (plus aluminized barrier & dry ice/gel bricks for 72-96h air holds) and 24-month -20°C laser-coded traceability.
 - Stage 03 · Pre-Cooled -20°C 20RF / 40RH Reefer Stuffing & Quarantine Dispatch: Sealed cold-dock palletization on non-porous blue HDPE pallets in Jimo (~45 min from Qingdao Qianwan Reefer Plug-In Terminal CNTAO), loaded strictly below the T-bar red airflow clearance line (26.0 CBM / 21 MT usable in 20RF; 58.0 CBM / 26 MT usable in 40RH), sealed with dual single-use USB PDF temperature data loggers under 30/40/30 milestone inspection settlement.
