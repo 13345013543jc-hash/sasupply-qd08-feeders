@@ -757,6 +757,8 @@
       html { scroll-behavior: auto; }
       .parallax-img { transform: none !important; }
     }
+    html:has(dialog[open]), html.modal-open, body.modal-open { overflow: hidden !important; overscroll-behavior: none !important; }
+    .modal-body { overscroll-behavior: contain; }
 </style>
 </head>
 <body>
@@ -1429,6 +1431,10 @@
           if (addBtn && tabObj.sku) {
             addBtn.setAttribute("data-add-sku", tabObj.sku);
           }
+          const trialBtn = cardEl.querySelector("[data-trial-sku]");
+          if (trialBtn && tabObj.sku) {
+            trialBtn.setAttribute("data-trial-sku", tabObj.sku);
+          }
         }
 
         if (cardId === "card4") {
@@ -1788,6 +1794,11 @@
         unlockDossierScroll();
       });
       dossierDlg.addEventListener("close", unlockDossierScroll);
+      window.addEventListener("wheel", function (ev) {
+        if (!dossierDlg || !dossierDlg.open) return;
+        const mb = ev.target && ev.target.closest ? ev.target.closest(".modal-body") : null;
+        if (!mb || mb.scrollHeight <= mb.clientHeight + 1) ev.preventDefault();
+      }, { passive: false });
       if (!("closedBy" in HTMLDialogElement.prototype)) {
         let downOut = false;
         const outOfRect = function (ev) {
